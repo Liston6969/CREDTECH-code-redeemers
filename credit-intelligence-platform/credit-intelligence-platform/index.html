@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Credit Intelligence Platform</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Credit Intelligence Platform</h1>
+            <div class="connection-status" id="connectionStatus">
+                <span class="status-indicator connected"></span>
+                <span>Connected</span>
+            </div>
+        </header>
+
+        <main>
+            <div class="dashboard-grid">
+                <div class="card overview-card">
+                    <h2>Market Overview</h2>
+                    <div class="overview-stats">
+                        <div class="stat">
+                            <h3 id="totalCompanies">Loading...</h3>
+                            <p>Total Companies</p>
+                        </div>
+                        <div class="stat">
+                            <h3 id="avgCreditScore">Loading...</h3>
+                            <p>Average Credit Score</p>
+                        </div>
+                        <div class="stat">
+                            <h3 id="riskAlerts">Loading...</h3>
+                            <p>Risk Alerts</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card chart-card">
+                    <h2>Credit Score Distribution</h2>
+                    <canvas id="creditChart"></canvas>
+                </div>
+
+                <div class="card companies-card">
+                    <h2>Company Monitoring</h2>
+                    <div class="search-bar">
+                        <input type="text" id="searchInput" placeholder="Search companies...">
+                        <button onclick="searchCompanies()">Search</button>
+                    </div>
+                    <div class="companies-list" id="companiesList">
+                        <div class="loading">Loading companies...</div>
+                    </div>
+                </div>
+
+                <div class="card alerts-card">
+                    <h2>Real-time Alerts</h2>
+                    <div class="alerts-list" id="alertsList">
+                        <div class="alert-item">
+                            <span class="alert-time">--:--</span>
+                            <span class="alert-message">System initializing...</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,1826 @@
+{
+  "AAPL": [
+    {
+      "date": "2025-07-22",
+      "creditScore": 850,
+      "timestamp": 1753196708914
+    },
+    {
+      "date": "2025-07-23",
+      "creditScore": 850,
+      "timestamp": 1753283108914
+    },
+    {
+      "date": "2025-07-24",
+      "creditScore": 845,
+      "timestamp": 1753369508914
+    },
+    {
+      "date": "2025-07-25",
+      "creditScore": 850,
+      "timestamp": 1753455908914
+    },
+    {
+      "date": "2025-07-26",
+      "creditScore": 850,
+      "timestamp": 1753542308914
+    },
+    {
+      "date": "2025-07-27",
+      "creditScore": 850,
+      "timestamp": 1753628708914
+    },
+    {
+      "date": "2025-07-28",
+      "creditScore": 846,
+      "timestamp": 1753715108914
+    },
+    {
+      "date": "2025-07-29",
+      "creditScore": 846,
+      "timestamp": 1753801508914
+    },
+    {
+      "date": "2025-07-30",
+      "creditScore": 850,
+      "timestamp": 1753887908914
+    },
+    {
+      "date": "2025-07-31",
+      "creditScore": 850,
+      "timestamp": 1753974308914
+    },
+    {
+      "date": "2025-08-01",
+      "creditScore": 847,
+      "timestamp": 1754060708914
+    },
+    {
+      "date": "2025-08-02",
+      "creditScore": 844,
+      "timestamp": 1754147108914
+    },
+    {
+      "date": "2025-08-03",
+      "creditScore": 850,
+      "timestamp": 1754233508914
+    },
+    {
+      "date": "2025-08-04",
+      "creditScore": 850,
+      "timestamp": 1754319908914
+    },
+    {
+      "date": "2025-08-05",
+      "creditScore": 850,
+      "timestamp": 1754406308914
+    },
+    {
+      "date": "2025-08-06",
+      "creditScore": 845,
+      "timestamp": 1754492708914
+    },
+    {
+      "date": "2025-08-07",
+      "creditScore": 841,
+      "timestamp": 1754579108914
+    },
+    {
+      "date": "2025-08-08",
+      "creditScore": 841,
+      "timestamp": 1754665508914
+    },
+    {
+      "date": "2025-08-09",
+      "creditScore": 847,
+      "timestamp": 1754751908914
+    },
+    {
+      "date": "2025-08-10",
+      "creditScore": 837,
+      "timestamp": 1754838308914
+    },
+    {
+      "date": "2025-08-11",
+      "creditScore": 845,
+      "timestamp": 1754924708914
+    },
+    {
+      "date": "2025-08-12",
+      "creditScore": 847,
+      "timestamp": 1755011108914
+    },
+    {
+      "date": "2025-08-13",
+      "creditScore": 847,
+      "timestamp": 1755097508914
+    },
+    {
+      "date": "2025-08-14",
+      "creditScore": 835,
+      "timestamp": 1755183908914
+    },
+    {
+      "date": "2025-08-15",
+      "creditScore": 838,
+      "timestamp": 1755270308914
+    },
+    {
+      "date": "2025-08-16",
+      "creditScore": 850,
+      "timestamp": 1755356708914
+    },
+    {
+      "date": "2025-08-17",
+      "creditScore": 850,
+      "timestamp": 1755443108914
+    },
+    {
+      "date": "2025-08-18",
+      "creditScore": 849,
+      "timestamp": 1755529508914
+    },
+    {
+      "date": "2025-08-19",
+      "creditScore": 845,
+      "timestamp": 1755615908914
+    },
+    {
+      "date": "2025-08-20",
+      "creditScore": 845,
+      "timestamp": 1755702308914
+    }
+  ],
+  "GOOGL": [
+    {
+      "date": "2025-07-22",
+      "creditScore": 830,
+      "timestamp": 1753196708917
+    },
+    {
+      "date": "2025-07-23",
+      "creditScore": 813,
+      "timestamp": 1753283108917
+    },
+    {
+      "date": "2025-07-24",
+      "creditScore": 824,
+      "timestamp": 1753369508917
+    },
+    {
+      "date": "2025-07-25",
+      "creditScore": 825,
+      "timestamp": 1753455908917
+    },
+    {
+      "date": "2025-07-26",
+      "creditScore": 830,
+      "timestamp": 1753542308917
+    },
+    {
+      "date": "2025-07-27",
+      "creditScore": 832,
+      "timestamp": 1753628708917
+    },
+    {
+      "date": "2025-07-28",
+      "creditScore": 830,
+      "timestamp": 1753715108917
+    },
+    {
+      "date": "2025-07-29",
+      "creditScore": 825,
+      "timestamp": 1753801508917
+    },
+    {
+      "date": "2025-07-30",
+      "creditScore": 829,
+      "timestamp": 1753887908917
+    },
+    {
+      "date": "2025-07-31",
+      "creditScore": 824,
+      "timestamp": 1753974308917
+    },
+    {
+      "date": "2025-08-01",
+      "creditScore": 815,
+      "timestamp": 1754060708917
+    },
+    {
+      "date": "2025-08-02",
+      "creditScore": 834,
+      "timestamp": 1754147108917
+    },
+    {
+      "date": "2025-08-03",
+      "creditScore": 832,
+      "timestamp": 1754233508917
+    },
+    {
+      "date": "2025-08-04",
+      "creditScore": 831,
+      "timestamp": 1754319908917
+    },
+    {
+      "date": "2025-08-05",
+      "creditScore": 828,
+      "timestamp": 1754406308917
+    },
+    {
+      "date": "2025-08-06",
+      "creditScore": 816,
+      "timestamp": 1754492708917
+    },
+    {
+      "date": "2025-08-07",
+      "creditScore": 822,
+      "timestamp": 1754579108917
+    },
+    {
+      "date": "2025-08-08",
+      "creditScore": 815,
+      "timestamp": 1754665508917
+    },
+    {
+      "date": "2025-08-09",
+      "creditScore": 810,
+      "timestamp": 1754751908917
+    },
+    {
+      "date": "2025-08-10",
+      "creditScore": 810,
+      "timestamp": 1754838308917
+    },
+    {
+      "date": "2025-08-11",
+      "creditScore": 824,
+      "timestamp": 1754924708917
+    },
+    {
+      "date": "2025-08-12",
+      "creditScore": 817,
+      "timestamp": 1755011108917
+    },
+    {
+      "date": "2025-08-13",
+      "creditScore": 820,
+      "timestamp": 1755097508917
+    },
+    {
+      "date": "2025-08-14",
+      "creditScore": 825,
+      "timestamp": 1755183908917
+    },
+    {
+      "date": "2025-08-15",
+      "creditScore": 818,
+      "timestamp": 1755270308917
+    },
+    {
+      "date": "2025-08-16",
+      "creditScore": 815,
+      "timestamp": 1755356708917
+    },
+    {
+      "date": "2025-08-17",
+      "creditScore": 806,
+      "timestamp": 1755443108917
+    },
+    {
+      "date": "2025-08-18",
+      "creditScore": 815,
+      "timestamp": 1755529508917
+    },
+    {
+      "date": "2025-08-19",
+      "creditScore": 825,
+      "timestamp": 1755615908917
+    },
+    {
+      "date": "2025-08-20",
+      "creditScore": 816,
+      "timestamp": 1755702308917
+    }
+  ],
+  "MSFT": [
+    {
+      "date": "2025-07-22",
+      "creditScore": 824,
+      "timestamp": 1753196708917
+    },
+    {
+      "date": "2025-07-23",
+      "creditScore": 826,
+      "timestamp": 1753283108917
+    },
+    {
+      "date": "2025-07-24",
+      "creditScore": 821,
+      "timestamp": 1753369508917
+    },
+    {
+      "date": "2025-07-25",
+      "creditScore": 825,
+      "timestamp": 1753455908917
+    },
+    {
+      "date": "2025-07-26",
+      "creditScore": 834,
+      "timestamp": 1753542308917
+    },
+    {
+      "date": "2025-07-27",
+      "creditScore": 830,
+      "timestamp": 1753628708917
+    },
+    {
+      "date": "2025-07-28",
+      "creditScore": 834,
+      "timestamp": 1753715108917
+    },
+    {
+      "date": "2025-07-29",
+      "creditScore": 843,
+      "timestamp": 1753801508917
+    },
+    {
+      "date": "2025-07-30",
+      "creditScore": 841,
+      "timestamp": 1753887908917
+    },
+    {
+      "date": "2025-07-31",
+      "creditScore": 828,
+      "timestamp": 1753974308917
+    },
+    {
+      "date": "2025-08-01",
+      "creditScore": 824,
+      "timestamp": 1754060708917
+    },
+    {
+      "date": "2025-08-02",
+      "creditScore": 844,
+      "timestamp": 1754147108917
+    },
+    {
+      "date": "2025-08-03",
+      "creditScore": 830,
+      "timestamp": 1754233508917
+    },
+    {
+      "date": "2025-08-04",
+      "creditScore": 837,
+      "timestamp": 1754319908917
+    },
+    {
+      "date": "2025-08-05",
+      "creditScore": 829,
+      "timestamp": 1754406308917
+    },
+    {
+      "date": "2025-08-06",
+      "creditScore": 836,
+      "timestamp": 1754492708917
+    },
+    {
+      "date": "2025-08-07",
+      "creditScore": 832,
+      "timestamp": 1754579108917
+    },
+    {
+      "date": "2025-08-08",
+      "creditScore": 827,
+      "timestamp": 1754665508917
+    },
+    {
+      "date": "2025-08-09",
+      "creditScore": 832,
+      "timestamp": 1754751908917
+    },
+    {
+      "date": "2025-08-10",
+      "creditScore": 829,
+      "timestamp": 1754838308917
+    },
+    {
+      "date": "2025-08-11",
+      "creditScore": 832,
+      "timestamp": 1754924708917
+    },
+    {
+      "date": "2025-08-12",
+      "creditScore": 834,
+      "timestamp": 1755011108917
+    },
+    {
+      "date": "2025-08-13",
+      "creditScore": 822,
+      "timestamp": 1755097508917
+    },
+    {
+      "date": "2025-08-14",
+      "creditScore": 831,
+      "timestamp": 1755183908917
+    },
+    {
+      "date": "2025-08-15",
+      "creditScore": 833,
+      "timestamp": 1755270308917
+    },
+    {
+      "date": "2025-08-16",
+      "creditScore": 821,
+      "timestamp": 1755356708917
+    },
+    {
+      "date": "2025-08-17",
+      "creditScore": 823,
+      "timestamp": 1755443108917
+    },
+    {
+      "date": "2025-08-18",
+      "creditScore": 817,
+      "timestamp": 1755529508917
+    },
+    {
+      "date": "2025-08-19",
+      "creditScore": 825,
+      "timestamp": 1755615908917
+    },
+    {
+      "date": "2025-08-20",
+      "creditScore": 828,
+      "timestamp": 1755702308917
+    }
+  ],
+  "TSLA": [
+    {
+      "date": "2025-07-22",
+      "creditScore": 719,
+      "timestamp": 1753196708918
+    },
+    {
+      "date": "2025-07-23",
+      "creditScore": 726,
+      "timestamp": 1753283108918
+    },
+    {
+      "date": "2025-07-24",
+      "creditScore": 725,
+      "timestamp": 1753369508918
+    },
+    {
+      "date": "2025-07-25",
+      "creditScore": 728,
+      "timestamp": 1753455908918
+    },
+    {
+      "date": "2025-07-26",
+      "creditScore": 728,
+      "timestamp": 1753542308918
+    },
+    {
+      "date": "2025-07-27",
+      "creditScore": 729,
+      "timestamp": 1753628708918
+    },
+    {
+      "date": "2025-07-28",
+      "creditScore": 720,
+      "timestamp": 1753715108918
+    },
+    {
+      "date": "2025-07-29",
+      "creditScore": 720,
+      "timestamp": 1753801508918
+    },
+    {
+      "date": "2025-07-30",
+      "creditScore": 719,
+      "timestamp": 1753887908918
+    },
+    {
+      "date": "2025-07-31",
+      "creditScore": 716,
+      "timestamp": 1753974308918
+    },
+    {
+      "date": "2025-08-01",
+      "creditScore": 726,
+      "timestamp": 1754060708918
+    },
+    {
+      "date": "2025-08-02",
+      "creditScore": 722,
+      "timestamp": 1754147108918
+    },
+    {
+      "date": "2025-08-03",
+      "creditScore": 732,
+      "timestamp": 1754233508918
+    },
+    {
+      "date": "2025-08-04",
+      "creditScore": 720,
+      "timestamp": 1754319908918
+    },
+    {
+      "date": "2025-08-05",
+      "creditScore": 716,
+      "timestamp": 1754406308918
+    },
+    {
+      "date": "2025-08-06",
+      "creditScore": 724,
+      "timestamp": 1754492708918
+    },
+    {
+      "date": "2025-08-07",
+      "creditScore": 715,
+      "timestamp": 1754579108918
+    },
+    {
+      "date": "2025-08-08",
+      "creditScore": 713,
+      "timestamp": 1754665508918
+    },
+    {
+      "date": "2025-08-09",
+      "creditScore": 710,
+      "timestamp": 1754751908918
+    },
+    {
+      "date": "2025-08-10",
+      "creditScore": 711,
+      "timestamp": 1754838308918
+    },
+    {
+      "date": "2025-08-11",
+      "creditScore": 725,
+      "timestamp": 1754924708918
+    },
+    {
+      "date": "2025-08-12",
+      "creditScore": 720,
+      "timestamp": 1755011108918
+    },
+    {
+      "date": "2025-08-13",
+      "creditScore": 717,
+      "timestamp": 1755097508918
+    },
+    {
+      "date": "2025-08-14",
+      "creditScore": 722,
+      "timestamp": 1755183908918
+    },
+    {
+      "date": "2025-08-15",
+      "creditScore": 724,
+      "timestamp": 1755270308918
+    },
+    {
+      "date": "2025-08-16",
+      "creditScore": 715,
+      "timestamp": 1755356708918
+    },
+    {
+      "date": "2025-08-17",
+      "creditScore": 712,
+      "timestamp": 1755443108918
+    },
+    {
+      "date": "2025-08-18",
+      "creditScore": 716,
+      "timestamp": 1755529508918
+    },
+    {
+      "date": "2025-08-19",
+      "creditScore": 724,
+      "timestamp": 1755615908918
+    },
+    {
+      "date": "2025-08-20",
+      "creditScore": 708,
+      "timestamp": 1755702308918
+    }
+  ],
+  "JPM": [
+    {
+      "date": "2025-07-22",
+      "creditScore": 775,
+      "timestamp": 1753196708918
+    },
+    {
+      "date": "2025-07-23",
+      "creditScore": 774,
+      "timestamp": 1753283108918
+    },
+    {
+      "date": "2025-07-24",
+      "creditScore": 772,
+      "timestamp": 1753369508918
+    },
+    {
+      "date": "2025-07-25",
+      "creditScore": 783,
+      "timestamp": 1753455908918
+    },
+    {
+      "date": "2025-07-26",
+      "creditScore": 777,
+      "timestamp": 1753542308918
+    },
+    {
+      "date": "2025-07-27",
+      "creditScore": 786,
+      "timestamp": 1753628708918
+    },
+    {
+      "date": "2025-07-28",
+      "creditScore": 787,
+      "timestamp": 1753715108918
+    },
+    {
+      "date": "2025-07-29",
+      "creditScore": 781,
+      "timestamp": 1753801508918
+    },
+    {
+      "date": "2025-07-30",
+      "creditScore": 783,
+      "timestamp": 1753887908918
+    },
+    {
+      "date": "2025-07-31",
+      "creditScore": 774,
+      "timestamp": 1753974308918
+    },
+    {
+      "date": "2025-08-01",
+      "creditScore": 792,
+      "timestamp": 1754060708918
+    },
+    {
+      "date": "2025-08-02",
+      "creditScore": 781,
+      "timestamp": 1754147108918
+    },
+    {
+      "date": "2025-08-03",
+      "creditScore": 781,
+      "timestamp": 1754233508918
+    },
+    {
+      "date": "2025-08-04",
+      "creditScore": 791,
+      "timestamp": 1754319908918
+    },
+    {
+      "date": "2025-08-05",
+      "creditScore": 791,
+      "timestamp": 1754406308918
+    },
+    {
+      "date": "2025-08-06",
+      "creditScore": 778,
+      "timestamp": 1754492708918
+    },
+    {
+      "date": "2025-08-07",
+      "creditScore": 787,
+      "timestamp": 1754579108918
+    },
+    {
+      "date": "2025-08-08",
+      "creditScore": 779,
+      "timestamp": 1754665508918
+    },
+    {
+      "date": "2025-08-09",
+      "creditScore": 772,
+      "timestamp": 1754751908918
+    },
+    {
+      "date": "2025-08-10",
+      "creditScore": 786,
+      "timestamp": 1754838308918
+    },
+    {
+      "date": "2025-08-11",
+      "creditScore": 768,
+      "timestamp": 1754924708918
+    },
+    {
+      "date": "2025-08-12",
+      "creditScore": 765,
+      "timestamp": 1755011108918
+    },
+    {
+      "date": "2025-08-13",
+      "creditScore": 768,
+      "timestamp": 1755097508918
+    },
+    {
+      "date": "2025-08-14",
+      "creditScore": 778,
+      "timestamp": 1755183908918
+    },
+    {
+      "date": "2025-08-15",
+      "creditScore": 785,
+      "timestamp": 1755270308918
+    },
+    {
+      "date": "2025-08-16",
+      "creditScore": 768,
+      "timestamp": 1755356708918
+    },
+    {
+      "date": "2025-08-17",
+      "creditScore": 781,
+      "timestamp": 1755443108918
+    },
+    {
+      "date": "2025-08-18",
+      "creditScore": 778,
+      "timestamp": 1755529508918
+    },
+    {
+      "date": "2025-08-19",
+      "creditScore": 769,
+      "timestamp": 1755615908918
+    },
+    {
+      "date": "2025-08-20",
+      "creditScore": 784,
+      "timestamp": 1755702308918
+    }
+  ],
+  "WMT": [
+    {
+      "date": "2025-07-22",
+      "creditScore": 754,
+      "timestamp": 1753196708918
+    },
+    {
+      "date": "2025-07-23",
+      "creditScore": 745,
+      "timestamp": 1753283108918
+    },
+    {
+      "date": "2025-07-24",
+      "creditScore": 750,
+      "timestamp": 1753369508918
+    },
+    {
+      "date": "2025-07-25",
+      "creditScore": 757,
+      "timestamp": 1753455908918
+    },
+    {
+      "date": "2025-07-26",
+      "creditScore": 757,
+      "timestamp": 1753542308918
+    },
+    {
+      "date": "2025-07-27",
+      "creditScore": 763,
+      "timestamp": 1753628708918
+    },
+    {
+      "date": "2025-07-28",
+      "creditScore": 763,
+      "timestamp": 1753715108918
+    },
+    {
+      "date": "2025-07-29",
+      "creditScore": 760,
+      "timestamp": 1753801508918
+    },
+    {
+      "date": "2025-07-30",
+      "creditScore": 748,
+      "timestamp": 1753887908918
+    },
+    {
+      "date": "2025-07-31",
+      "creditScore": 745,
+      "timestamp": 1753974308918
+    },
+    {
+      "date": "2025-08-01",
+      "creditScore": 764,
+      "timestamp": 1754060708918
+    },
+    {
+      "date": "2025-08-02",
+      "creditScore": 748,
+      "timestamp": 1754147108918
+    },
+    {
+      "date": "2025-08-03",
+      "creditScore": 756,
+      "timestamp": 1754233508918
+    },
+    {
+      "date": "2025-08-04",
+      "creditScore": 756,
+      "timestamp": 1754319908918
+    },
+    {
+      "date": "2025-08-05",
+      "creditScore": 747,
+      "timestamp": 1754406308918
+    },
+    {
+      "date": "2025-08-06",
+      "creditScore": 760,
+      "timestamp": 1754492708918
+    },
+    {
+      "date": "2025-08-07",
+      "creditScore": 741,
+      "timestamp": 1754579108918
+    },
+    {
+      "date": "2025-08-08",
+      "creditScore": 756,
+      "timestamp": 1754665508918
+    },
+    {
+      "date": "2025-08-09",
+      "creditScore": 757,
+      "timestamp": 1754751908918
+    },
+    {
+      "date": "2025-08-10",
+      "creditScore": 748,
+      "timestamp": 1754838308918
+    },
+    {
+      "date": "2025-08-11",
+      "creditScore": 755,
+      "timestamp": 1754924708918
+    },
+    {
+      "date": "2025-08-12",
+      "creditScore": 740,
+      "timestamp": 1755011108918
+    },
+    {
+      "date": "2025-08-13",
+      "creditScore": 751,
+      "timestamp": 1755097508918
+    },
+    {
+      "date": "2025-08-14",
+      "creditScore": 743,
+      "timestamp": 1755183908918
+    },
+    {
+      "date": "2025-08-15",
+      "creditScore": 744,
+      "timestamp": 1755270308918
+    },
+    {
+      "date": "2025-08-16",
+      "creditScore": 747,
+      "timestamp": 1755356708918
+    },
+    {
+      "date": "2025-08-17",
+      "creditScore": 744,
+      "timestamp": 1755443108918
+    },
+    {
+      "date": "2025-08-18",
+      "creditScore": 736,
+      "timestamp": 1755529508918
+    },
+    {
+      "date": "2025-08-19",
+      "creditScore": 753,
+      "timestamp": 1755615908918
+    },
+    {
+      "date": "2025-08-20",
+      "creditScore": 746,
+      "timestamp": 1755702308918
+    }
+  ],
+  "V": [
+    {
+      "date": "2025-07-22",
+      "creditScore": 844,
+      "timestamp": 1753196708918
+    },
+    {
+      "date": "2025-07-23",
+      "creditScore": 831,
+      "timestamp": 1753283108918
+    },
+    {
+      "date": "2025-07-24",
+      "creditScore": 840,
+      "timestamp": 1753369508918
+    },
+    {
+      "date": "2025-07-25",
+      "creditScore": 835,
+      "timestamp": 1753455908918
+    },
+    {
+      "date": "2025-07-26",
+      "creditScore": 843,
+      "timestamp": 1753542308918
+    },
+    {
+      "date": "2025-07-27",
+      "creditScore": 845,
+      "timestamp": 1753628708918
+    },
+    {
+      "date": "2025-07-28",
+      "creditScore": 838,
+      "timestamp": 1753715108918
+    },
+    {
+      "date": "2025-07-29",
+      "creditScore": 850,
+      "timestamp": 1753801508918
+    },
+    {
+      "date": "2025-07-30",
+      "creditScore": 841,
+      "timestamp": 1753887908918
+    },
+    {
+      "date": "2025-07-31",
+      "creditScore": 845,
+      "timestamp": 1753974308918
+    },
+    {
+      "date": "2025-08-01",
+      "creditScore": 834,
+      "timestamp": 1754060708918
+    },
+    {
+      "date": "2025-08-02",
+      "creditScore": 834,
+      "timestamp": 1754147108918
+    },
+    {
+      "date": "2025-08-03",
+      "creditScore": 850,
+      "timestamp": 1754233508918
+    },
+    {
+      "date": "2025-08-04",
+      "creditScore": 839,
+      "timestamp": 1754319908918
+    },
+    {
+      "date": "2025-08-05",
+      "creditScore": 847,
+      "timestamp": 1754406308918
+    },
+    {
+      "date": "2025-08-06",
+      "creditScore": 849,
+      "timestamp": 1754492708918
+    },
+    {
+      "date": "2025-08-07",
+      "creditScore": 833,
+      "timestamp": 1754579108918
+    },
+    {
+      "date": "2025-08-08",
+      "creditScore": 839,
+      "timestamp": 1754665508918
+    },
+    {
+      "date": "2025-08-09",
+      "creditScore": 835,
+      "timestamp": 1754751908918
+    },
+    {
+      "date": "2025-08-10",
+      "creditScore": 846,
+      "timestamp": 1754838308918
+    },
+    {
+      "date": "2025-08-11",
+      "creditScore": 839,
+      "timestamp": 1754924708918
+    },
+    {
+      "date": "2025-08-12",
+      "creditScore": 845,
+      "timestamp": 1755011108918
+    },
+    {
+      "date": "2025-08-13",
+      "creditScore": 844,
+      "timestamp": 1755097508918
+    },
+    {
+      "date": "2025-08-14",
+      "creditScore": 831,
+      "timestamp": 1755183908918
+    },
+    {
+      "date": "2025-08-15",
+      "creditScore": 839,
+      "timestamp": 1755270308918
+    },
+    {
+      "date": "2025-08-16",
+      "creditScore": 825,
+      "timestamp": 1755356708918
+    },
+    {
+      "date": "2025-08-17",
+      "creditScore": 827,
+      "timestamp": 1755443108918
+    },
+    {
+      "date": "2025-08-18",
+      "creditScore": 835,
+      "timestamp": 1755529508918
+    },
+    {
+      "date": "2025-08-19",
+      "creditScore": 840,
+      "timestamp": 1755615908918
+    },
+    {
+      "date": "2025-08-20",
+      "creditScore": 833,
+      "timestamp": 1755702308918
+    }
+  ],
+  "JNJ": [
+    {
+      "date": "2025-07-22",
+      "creditScore": 813,
+      "timestamp": 1753196708919
+    },
+    {
+      "date": "2025-07-23",
+      "creditScore": 806,
+      "timestamp": 1753283108919
+    },
+    {
+      "date": "2025-07-24",
+      "creditScore": 803,
+      "timestamp": 1753369508919
+    },
+    {
+      "date": "2025-07-25",
+      "creditScore": 802,
+      "timestamp": 1753455908919
+    },
+    {
+      "date": "2025-07-26",
+      "creditScore": 804,
+      "timestamp": 1753542308919
+    },
+    {
+      "date": "2025-07-27",
+      "creditScore": 823,
+      "timestamp": 1753628708919
+    },
+    {
+      "date": "2025-07-28",
+      "creditScore": 809,
+      "timestamp": 1753715108919
+    },
+    {
+      "date": "2025-07-29",
+      "creditScore": 816,
+      "timestamp": 1753801508919
+    },
+    {
+      "date": "2025-07-30",
+      "creditScore": 805,
+      "timestamp": 1753887908919
+    },
+    {
+      "date": "2025-07-31",
+      "creditScore": 819,
+      "timestamp": 1753974308919
+    },
+    {
+      "date": "2025-08-01",
+      "creditScore": 804,
+      "timestamp": 1754060708919
+    },
+    {
+      "date": "2025-08-02",
+      "creditScore": 811,
+      "timestamp": 1754147108919
+    },
+    {
+      "date": "2025-08-03",
+      "creditScore": 809,
+      "timestamp": 1754233508919
+    },
+    {
+      "date": "2025-08-04",
+      "creditScore": 819,
+      "timestamp": 1754319908919
+    },
+    {
+      "date": "2025-08-05",
+      "creditScore": 812,
+      "timestamp": 1754406308919
+    },
+    {
+      "date": "2025-08-06",
+      "creditScore": 818,
+      "timestamp": 1754492708919
+    },
+    {
+      "date": "2025-08-07",
+      "creditScore": 799,
+      "timestamp": 1754579108919
+    },
+    {
+      "date": "2025-08-08",
+      "creditScore": 810,
+      "timestamp": 1754665508919
+    },
+    {
+      "date": "2025-08-09",
+      "creditScore": 807,
+      "timestamp": 1754751908919
+    },
+    {
+      "date": "2025-08-10",
+      "creditScore": 812,
+      "timestamp": 1754838308919
+    },
+    {
+      "date": "2025-08-11",
+      "creditScore": 806,
+      "timestamp": 1754924708919
+    },
+    {
+      "date": "2025-08-12",
+      "creditScore": 796,
+      "timestamp": 1755011108919
+    },
+    {
+      "date": "2025-08-13",
+      "creditScore": 810,
+      "timestamp": 1755097508919
+    },
+    {
+      "date": "2025-08-14",
+      "creditScore": 801,
+      "timestamp": 1755183908919
+    },
+    {
+      "date": "2025-08-15",
+      "creditScore": 796,
+      "timestamp": 1755270308919
+    },
+    {
+      "date": "2025-08-16",
+      "creditScore": 805,
+      "timestamp": 1755356708919
+    },
+    {
+      "date": "2025-08-17",
+      "creditScore": 802,
+      "timestamp": 1755443108919
+    },
+    {
+      "date": "2025-08-18",
+      "creditScore": 804,
+      "timestamp": 1755529508919
+    },
+    {
+      "date": "2025-08-19",
+      "creditScore": 813,
+      "timestamp": 1755615908919
+    },
+    {
+      "date": "2025-08-20",
+      "creditScore": 816,
+      "timestamp": 1755702308919
+    }
+  ],
+  "PG": [
+    {
+      "date": "2025-07-22",
+      "creditScore": 780,
+      "timestamp": 1753196708919
+    },
+    {
+      "date": "2025-07-23",
+      "creditScore": 793,
+      "timestamp": 1753283108919
+    },
+    {
+      "date": "2025-07-24",
+      "creditScore": 790,
+      "timestamp": 1753369508919
+    },
+    {
+      "date": "2025-07-25",
+      "creditScore": 785,
+      "timestamp": 1753455908919
+    },
+    {
+      "date": "2025-07-26",
+      "creditScore": 789,
+      "timestamp": 1753542308919
+    },
+    {
+      "date": "2025-07-27",
+      "creditScore": 802,
+      "timestamp": 1753628708919
+    },
+    {
+      "date": "2025-07-28",
+      "creditScore": 791,
+      "timestamp": 1753715108919
+    },
+    {
+      "date": "2025-07-29",
+      "creditScore": 792,
+      "timestamp": 1753801508919
+    },
+    {
+      "date": "2025-07-30",
+      "creditScore": 792,
+      "timestamp": 1753887908919
+    },
+    {
+      "date": "2025-07-31",
+      "creditScore": 798,
+      "timestamp": 1753974308919
+    },
+    {
+      "date": "2025-08-01",
+      "creditScore": 786,
+      "timestamp": 1754060708919
+    },
+    {
+      "date": "2025-08-02",
+      "creditScore": 790,
+      "timestamp": 1754147108919
+    },
+    {
+      "date": "2025-08-03",
+      "creditScore": 793,
+      "timestamp": 1754233508919
+    },
+    {
+      "date": "2025-08-04",
+      "creditScore": 784,
+      "timestamp": 1754319908919
+    },
+    {
+      "date": "2025-08-05",
+      "creditScore": 794,
+      "timestamp": 1754406308919
+    },
+    {
+      "date": "2025-08-06",
+      "creditScore": 784,
+      "timestamp": 1754492708919
+    },
+    {
+      "date": "2025-08-07",
+      "creditScore": 799,
+      "timestamp": 1754579108919
+    },
+    {
+      "date": "2025-08-08",
+      "creditScore": 788,
+      "timestamp": 1754665508919
+    },
+    {
+      "date": "2025-08-09",
+      "creditScore": 788,
+      "timestamp": 1754751908919
+    },
+    {
+      "date": "2025-08-10",
+      "creditScore": 781,
+      "timestamp": 1754838308919
+    },
+    {
+      "date": "2025-08-11",
+      "creditScore": 793,
+      "timestamp": 1754924708919
+    },
+    {
+      "date": "2025-08-12",
+      "creditScore": 790,
+      "timestamp": 1755011108919
+    },
+    {
+      "date": "2025-08-13",
+      "creditScore": 787,
+      "timestamp": 1755097508919
+    },
+    {
+      "date": "2025-08-14",
+      "creditScore": 783,
+      "timestamp": 1755183908919
+    },
+    {
+      "date": "2025-08-15",
+      "creditScore": 787,
+      "timestamp": 1755270308919
+    },
+    {
+      "date": "2025-08-16",
+      "creditScore": 778,
+      "timestamp": 1755356708919
+    },
+    {
+      "date": "2025-08-17",
+      "creditScore": 791,
+      "timestamp": 1755443108919
+    },
+    {
+      "date": "2025-08-18",
+      "creditScore": 787,
+      "timestamp": 1755529508919
+    },
+    {
+      "date": "2025-08-19",
+      "creditScore": 789,
+      "timestamp": 1755615908919
+    },
+    {
+      "date": "2025-08-20",
+      "creditScore": 793,
+      "timestamp": 1755702308919
+    }
+  ],
+  "UNH": [
+    {
+      "date": "2025-07-22",
+      "creditScore": 766,
+      "timestamp": 1753196708919
+    },
+    {
+      "date": "2025-07-23",
+      "creditScore": 765,
+      "timestamp": 1753283108919
+    },
+    {
+      "date": "2025-07-24",
+      "creditScore": 760,
+      "timestamp": 1753369508919
+    },
+    {
+      "date": "2025-07-25",
+      "creditScore": 754,
+      "timestamp": 1753455908919
+    },
+    {
+      "date": "2025-07-26",
+      "creditScore": 768,
+      "timestamp": 1753542308919
+    },
+    {
+      "date": "2025-07-27",
+      "creditScore": 766,
+      "timestamp": 1753628708919
+    },
+    {
+      "date": "2025-07-28",
+      "creditScore": 770,
+      "timestamp": 1753715108919
+    },
+    {
+      "date": "2025-07-29",
+      "creditScore": 767,
+      "timestamp": 1753801508919
+    },
+    {
+      "date": "2025-07-30",
+      "creditScore": 771,
+      "timestamp": 1753887908919
+    },
+    {
+      "date": "2025-07-31",
+      "creditScore": 774,
+      "timestamp": 1753974308919
+    },
+    {
+      "date": "2025-08-01",
+      "creditScore": 767,
+      "timestamp": 1754060708919
+    },
+    {
+      "date": "2025-08-02",
+      "creditScore": 770,
+      "timestamp": 1754147108919
+    },
+    {
+      "date": "2025-08-03",
+      "creditScore": 759,
+      "timestamp": 1754233508919
+    },
+    {
+      "date": "2025-08-04",
+      "creditScore": 752,
+      "timestamp": 1754319908919
+    },
+    {
+      "date": "2025-08-05",
+      "creditScore": 770,
+      "timestamp": 1754406308919
+    },
+    {
+      "date": "2025-08-06",
+      "creditScore": 768,
+      "timestamp": 1754492708919
+    },
+    {
+      "date": "2025-08-07",
+      "creditScore": 766,
+      "timestamp": 1754579108919
+    },
+    {
+      "date": "2025-08-08",
+      "creditScore": 750,
+      "timestamp": 1754665508919
+    },
+    {
+      "date": "2025-08-09",
+      "creditScore": 753,
+      "timestamp": 1754751908919
+    },
+    {
+      "date": "2025-08-10",
+      "creditScore": 762,
+      "timestamp": 1754838308919
+    },
+    {
+      "date": "2025-08-11",
+      "creditScore": 762,
+      "timestamp": 1754924708919
+    },
+    {
+      "date": "2025-08-12",
+      "creditScore": 761,
+      "timestamp": 1755011108919
+    },
+    {
+      "date": "2025-08-13",
+      "creditScore": 752,
+      "timestamp": 1755097508919
+    },
+    {
+      "date": "2025-08-14",
+      "creditScore": 749,
+      "timestamp": 1755183908919
+    },
+    {
+      "date": "2025-08-15",
+      "creditScore": 761,
+      "timestamp": 1755270308919
+    },
+    {
+      "date": "2025-08-16",
+      "creditScore": 760,
+      "timestamp": 1755356708919
+    },
+    {
+      "date": "2025-08-17",
+      "creditScore": 752,
+      "timestamp": 1755443108919
+    },
+    {
+      "date": "2025-08-18",
+      "creditScore": 761,
+      "timestamp": 1755529508919
+    },
+    {
+      "date": "2025-08-19",
+      "creditScore": 751,
+      "timestamp": 1755615908919
+    },
+    {
+      "date": "2025-08-20",
+      "creditScore": 758,
+      "timestamp": 1755702308919
+    }
+  ],
+  "AMZN": [
+    {
+      "date": "2025-07-22",
+      "creditScore": 798,
+      "timestamp": 1753196708920
+    },
+    {
+      "date": "2025-07-23",
+      "creditScore": 796,
+      "timestamp": 1753283108920
+    },
+    {
+      "date": "2025-07-24",
+      "creditScore": 794,
+      "timestamp": 1753369508920
+    },
+    {
+      "date": "2025-07-25",
+      "creditScore": 786,
+      "timestamp": 1753455908920
+    },
+    {
+      "date": "2025-07-26",
+      "creditScore": 797,
+      "timestamp": 1753542308920
+    },
+    {
+      "date": "2025-07-27",
+      "creditScore": 785,
+      "timestamp": 1753628708920
+    },
+    {
+      "date": "2025-07-28",
+      "creditScore": 800,
+      "timestamp": 1753715108920
+    },
+    {
+      "date": "2025-07-29",
+      "creditScore": 796,
+      "timestamp": 1753801508920
+    },
+    {
+      "date": "2025-07-30",
+      "creditScore": 797,
+      "timestamp": 1753887908920
+    },
+    {
+      "date": "2025-07-31",
+      "creditScore": 790,
+      "timestamp": 1753974308920
+    },
+    {
+      "date": "2025-08-01",
+      "creditScore": 786,
+      "timestamp": 1754060708920
+    },
+    {
+      "date": "2025-08-02",
+      "creditScore": 795,
+      "timestamp": 1754147108920
+    },
+    {
+      "date": "2025-08-03",
+      "creditScore": 802,
+      "timestamp": 1754233508920
+    },
+    {
+      "date": "2025-08-04",
+      "creditScore": 801,
+      "timestamp": 1754319908920
+    },
+    {
+      "date": "2025-08-05",
+      "creditScore": 791,
+      "timestamp": 1754406308920
+    },
+    {
+      "date": "2025-08-06",
+      "creditScore": 791,
+      "timestamp": 1754492708920
+    },
+    {
+      "date": "2025-08-07",
+      "creditScore": 789,
+      "timestamp": 1754579108920
+    },
+    {
+      "date": "2025-08-08",
+      "creditScore": 779,
+      "timestamp": 1754665508920
+    },
+    {
+      "date": "2025-08-09",
+      "creditScore": 795,
+      "timestamp": 1754751908920
+    },
+    {
+      "date": "2025-08-10",
+      "creditScore": 790,
+      "timestamp": 1754838308920
+    },
+    {
+      "date": "2025-08-11",
+      "creditScore": 780,
+      "timestamp": 1754924708920
+    },
+    {
+      "date": "2025-08-12",
+      "creditScore": 784,
+      "timestamp": 1755011108920
+    },
+    {
+      "date": "2025-08-13",
+      "creditScore": 794,
+      "timestamp": 1755097508920
+    },
+    {
+      "date": "2025-08-14",
+      "creditScore": 789,
+      "timestamp": 1755183908920
+    },
+    {
+      "date": "2025-08-15",
+      "creditScore": 793,
+      "timestamp": 1755270308920
+    },
+    {
+      "date": "2025-08-16",
+      "creditScore": 786,
+      "timestamp": 1755356708920
+    },
+    {
+      "date": "2025-08-17",
+      "creditScore": 776,
+      "timestamp": 1755443108920
+    },
+    {
+      "date": "2025-08-18",
+      "creditScore": 779,
+      "timestamp": 1755529508920
+    },
+    {
+      "date": "2025-08-19",
+      "creditScore": 779,
+      "timestamp": 1755615908920
+    },
+    {
+      "date": "2025-08-20",
+      "creditScore": 782,
+      "timestamp": 1755702308920
+    }
+  ],
+  "META": [
+    {
+      "date": "2025-07-22",
+      "creditScore": 747,
+      "timestamp": 1753196708920
+    },
+    {
+      "date": "2025-07-23",
+      "creditScore": 744,
+      "timestamp": 1753283108920
+    },
+    {
+      "date": "2025-07-24",
+      "creditScore": 741,
+      "timestamp": 1753369508920
+    },
+    {
+      "date": "2025-07-25",
+      "creditScore": 747,
+      "timestamp": 1753455908920
+    },
+    {
+      "date": "2025-07-26",
+      "creditScore": 746,
+      "timestamp": 1753542308920
+    },
+    {
+      "date": "2025-07-27",
+      "creditScore": 742,
+      "timestamp": 1753628708920
+    },
+    {
+      "date": "2025-07-28",
+      "creditScore": 747,
+      "timestamp": 1753715108920
+    },
+    {
+      "date": "2025-07-29",
+      "creditScore": 752,
+      "timestamp": 1753801508920
+    },
+    {
+      "date": "2025-07-30",
+      "creditScore": 741,
+      "timestamp": 1753887908920
+    },
+    {
+      "date": "2025-07-31",
+      "creditScore": 748,
+      "timestamp": 1753974308920
+    },
+    {
+      "date": "2025-08-01",
+      "creditScore": 752,
+      "timestamp": 1754060708920
+    },
+    {
+      "date": "2025-08-02",
+      "creditScore": 737,
+      "timestamp": 1754147108920
+    },
+    {
+      "date": "2025-08-03",
+      "creditScore": 749,
+      "timestamp": 1754233508920
+    },
+    {
+      "date": "2025-08-04",
+      "creditScore": 733,
+      "timestamp": 1754319908920
+    },
+    {
+      "date": "2025-08-05",
+      "creditScore": 748,
+      "timestamp": 1754406308920
+    },
+    {
+      "date": "2025-08-06",
+      "creditScore": 750,
+      "timestamp": 1754492708920
+    },
+    {
+      "date": "2025-08-07",
+      "creditScore": 736,
+      "timestamp": 1754579108920
+    },
+    {
+      "date": "2025-08-08",
+      "creditScore": 733,
+      "timestamp": 1754665508920
+    },
+    {
+      "date": "2025-08-09",
+      "creditScore": 744,
+      "timestamp": 1754751908920
+    },
+    {
+      "date": "2025-08-10",
+      "creditScore": 731,
+      "timestamp": 1754838308920
+    },
+    {
+      "date": "2025-08-11",
+      "creditScore": 732,
+      "timestamp": 1754924708920
+    },
+    {
+      "date": "2025-08-12",
+      "creditScore": 735,
+      "timestamp": 1755011108920
+    },
+    {
+      "date": "2025-08-13",
+      "creditScore": 725,
+      "timestamp": 1755097508920
+    },
+    {
+      "date": "2025-08-14",
+      "creditScore": 727,
+      "timestamp": 1755183908920
+    },
+    {
+      "date": "2025-08-15",
+      "creditScore": 730,
+      "timestamp": 1755270308920
+    },
+    {
+      "date": "2025-08-16",
+      "creditScore": 726,
+      "timestamp": 1755356708920
+    },
+    {
+      "date": "2025-08-17",
+      "creditScore": 731,
+      "timestamp": 1755443108920
+    },
+    {
+      "date": "2025-08-18",
+      "creditScore": 737,
+      "timestamp": 1755529508920
+    },
+    {
+      "date": "2025-08-19",
+      "creditScore": 731,
+      "timestamp": 1755615908920
+    },
+    {
+      "date": "2025-08-20",
+      "creditScore": 728,
+      "timestamp": 1755702308920
+    }
+  ]
+}

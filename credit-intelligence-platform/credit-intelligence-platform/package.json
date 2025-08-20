@@ -1,0 +1,40 @@
+{
+  "name": "credit-intelligence-platform",
+  "version": "1.0.0",
+  "description": "Modern Credit Intelligence Dashboard - Web Version",
+  "main": "script.js",
+  "scripts": {
+    "dev": "python -m http.server 8000 || python3 -m http.server 8000 || php -S localhost:8000",
+    "build": "echo 'Static build complete - no build process needed'",
+    "start": "python -m http.server 8000",
+    "test": "echo 'Open index.html in browser to test'"
+  },
+  "keywords": [
+    "credit",
+    "intelligence",
+    "dashboard",
+    "financial",
+    "analytics",
+    "real-time",
+    "monitoring",
+    "netlify",
+    "vercel"
+  ],
+  "author": "Credit Intelligence Team",
+  "license": "MIT",
+  "engines": {
+    "node": ">=12"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/credit-intelligence-platform"
+  },
+  "homepage": "https://your-username.github.io/credit-intelligence-platform",
+  "dependencies": {},
+  "devDependencies": {},
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}
